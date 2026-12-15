@@ -1,0 +1,14 @@
+# Compiled C binaries
+*.o
+*.out
+a.out
+
+# Executable files without extensions
+if-else
+while-loop
+for-loop
+nested-loops
+
+# Core dumps
+core
+core.*
