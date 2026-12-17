@@ -3,13 +3,9 @@
 *.out
 a.out
 
-# Executable files without extensions
-if-else
-while-loop
-for-loop
-nested-loops
-for-loop
-switch
+# Binary directories
+/Flow-Control/binary/
+/Pointers/binary_1/
 
 # Core dumps
 core
