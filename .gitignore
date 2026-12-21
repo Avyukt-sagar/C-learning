@@ -6,6 +6,7 @@ a.out
 # Binary directories
 /Flow-Control/binary/
 /Pointers/binary_1/
+/Arrays/binary_2/
 
 # Core dumps
 core
