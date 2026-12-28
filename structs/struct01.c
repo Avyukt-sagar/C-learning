@@ -1,4 +1,4 @@
-//Declaration od struct :
+//Declaration of struct :
 #include <stdio.h>
 
 int main(){
